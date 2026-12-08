@@ -58,7 +58,7 @@
 "ABSL/O/E/SEC/20/03/0088","Aditya Birla Sun Life ESG Integration Strategy Fund",2.07,0.01,0.0,0.35,2.43,1.19,0.01,0.0,0.22,1.42
 "ABSL/O/D/SEC/26/07/0176","Aditya Birla Sun Life Financial Services Sectoral Debt Fund",0.35,0.03,0.0,0.07,0.45,0.17,0.03,0.0,0.04,0.24
 "ABSL/C/D/FTP/26/06/0178","Aditya Birla Sun Life Fixed Maturity Plan- Series Vc (114 Days)",0.13,0.03,0.0,0.03,0.19,0.05,0.03,0.0,0.01,0.09
-"ABSL/C/D/FTP/26/06/0177","Aditya Birla Sun Life Fixed Maturity Plan-Series Vb (136 Days)",0.13,0.0,0.0,0.02,0.15,0.05,0.0,0.0,0.0,0.05
+"ABSL/C/D/FTP/26/06/0177","Aditya Birla Sun Life Fixed Maturity Plan-Series Vb (136 Days)",0.11,0.0,0.0,0.02,0.13,0.03,0.0,0.0,0.0,0.03
 "ABSL/C/D/FTP/21/08/0099","Aditya Birla Sun Life Fixed Term Plan - Series Tq (1879 Days)",0.13,0.0,0.0,0.02,0.15,0.04,0.0,0.0,0.0,0.04
 "ABSL/O/E/FCF/98/08/0008","Aditya Birla Sun Life Flexi Cap Fund",1.34,0.03,0.0,0.28,1.65,0.67,0.03,0.0,0.18,0.88
 "ABSL/O/D/FLF/03/05/0021","Aditya Birla Sun Life Floating Interest Rates Fund",0.36,0.01,0.0,0.06,0.43,0.21,0.01,0.0,0.03,0.25
@@ -75,7 +75,7 @@
 "ABSL/O/E/LCF/02/09/0019","Aditya Birla Sun Life Large Cap Fund",1.34,0.03,0.0,0.31,1.68,0.78,0.03,0.0,0.21,1.02
 "ABSL/O/D/LIF/97/06/0006","Aditya Birla Sun Life Liquid Fund",0.3,0.0,0.0,0.05,0.35,0.18,0.0,0.0,0.03,0.21
 "ABSL/O/D/LON/21/10/0117","Aditya Birla Sun Life Long Term Fund",0.84,0.0,0.01,0.13,0.98,0.36,0.0,0.01,0.06,0.43
-"ABSL/O/E/SEC/14/12/0049","Aditya Birla Sun Life Manufacturing Equity Fund",1.83,0.06,0.0,0.44,2.33,1.03,0.06,0.0,0.31,1.4
+"ABSL/O/E/SEC/14/12/0049","Aditya Birla Sun Life Manufacturing Equity Fund",1.82,0.06,0.0,0.44,2.32,1.03,0.06,0.0,0.31,1.4
 "ABSL/O/D/MDF/09/02/0038","Aditya Birla Sun Life Medium Term Fund",1.32,0.0,0.0,0.23,1.55,0.71,0.0,0.0,0.12,0.83
 "ABSL/O/D/MLD/95/10/0003","Aditya Birla Sun Life Medium to Long Term Fund",0.96,0.0,0.0,0.17,1.13,0.59,0.0,0.0,0.1,0.69
 "ABSL/O/E/MIF/02/09/0017","Aditya Birla Sun Life Midcap Fund",1.55,0.06,0.0,0.4,2.01,0.84,0.06,0.0,0.29,1.19
@@ -103,7 +103,7 @@
 "ABSL/O/O/DIN/22/09/0140","Aditya Birla Sun Life Nifty SDL SEP 2027 Index Fund",0.41,0.0,0.0,0.07,0.48,0.15,0.0,0.0,0.03,0.18
 "ABSL/O/O/OIN/20/03/0090","Aditya Birla Sun Life Nifty Smallcap 50 Index Fund",0.88,0.01,0.0,0.29,1.18,0.41,0.01,0.0,0.22,0.64
 "ABSL/O/D/ONF/18/10/0074","Aditya Birla Sun Life Overnight Fund",0.17,0.0,0.01,0.02,0.2,0.04,0.0,0.01,0.0,0.05
-"ABSL/O/E/SEC/18/05/0054","Aditya Birla Sun Life Pharma and Healthcare Fund",1.87,0.04,0.0,0.37,2.28,0.8,0.04,0.0,0.21,1.05
+"ABSL/O/E/SEC/18/05/0054","Aditya Birla Sun Life Pharma and Healthcare Fund",1.87,0.04,0.0,0.37,2.28,0.79,0.04,0.0,0.21,1.04
 "ABSL/O/E/SEC/19/06/0086","Aditya Birla Sun Life PSU Equity Fund",1.56,0.01,0.0,0.29,1.86,0.61,0.01,0.0,0.14,0.76
 "ABSL/O/E/THE/24/01/0158","Aditya Birla Sun Life Quant Fund",1.77,0.12,0.01,0.61,2.51,0.65,0.12,0.01,0.46,1.24
 "ABSL/O/S/RET/18/09/0069","Aditya Birla Sun Life Retirement Fund-The 30s Plan",2.1,0.06,0.0,0.46,2.62,0.97,0.06,0.0,0.3,1.33
@@ -115,7 +115,7 @@
 "ABSL/O/O/FOD/21/12/0104","Aditya Birla Sun Life Silver ETF FoF",0.56,0.0,0.0,0.09,0.65,0.27,0.0,0.0,0.05,0.32
 "ABSL/O/E/SCF/06/02/0028","Aditya Birla Sun Life Small Cap Fund",1.56,0.05,0.0,0.36,1.97,0.75,0.05,0.0,0.24,1.04
 "ABSL/O/E/SEC/20/07/0092","Aditya Birla Sun Life Special Opportunities Fund",1.81,0.05,0.0,0.4,2.26,0.84,0.05,0.0,0.27,1.16
-"ABSL/O/E/THE/23/07/0149","Aditya Birla Sun Life Transportation and Logistics Fund",1.78,0.04,0.0,0.34,2.16,0.73,0.04,0.0,0.21,0.98
+"ABSL/O/E/THE/23/07/0149","Aditya Birla Sun Life Transportation and Logistics Fund",1.78,0.04,0.0,0.33,2.15,0.73,0.04,0.0,0.21,0.98
 "ABSL/O/D/USD/01/11/0015","Aditya Birla Sun Life Ultra Short Term Fund",0.5,0.0,0.0,0.08,0.58,0.27,0.0,0.0,0.04,0.31
 "ABSL/O/D/LOW/98/07/0007","Aditya Birla Sun Life Ultra Short to Short Term Fund",1.04,0.0,0.0,0.16,1.2,0.36,0.0,0.0,0.06,0.42
 "ABSL/O/O/FOO/21/07/0097","Aditya Birla Sun Life US Equity Passive FoF",0.6,0.0,0.0,0.1,0.7,0.29,0.0,0.0,0.05,0.34
@@ -139,91 +139,91 @@
 "ASKM/O/D /LIF/26/07/0001","Ask Liquid Fund",0.21,0.01,0.01,0.04,0.27,0.08,0.01,0.01,0.01,0.11
 "AXIS/O/H/AHF/18/05/0027","Axis Aggressive Hybrid Fund",1.81,0.02,0.0,0.36,2.19,0.92,0.02,0.0,0.21,1.15
 "AXIS/O/H/ARB/14/05/0018","Axis Arbitrage Fund",0.86,0.25,0.0,0.98,2.09,0.27,0.25,0.0,0.88,1.4
-"AXIS/O/H/BAF/17/05/0024","Axis Balanced Advantage Fund",1.63,0.06,0.0,0.48,2.17,0.66,0.06,0.0,0.27,0.99
+"AXIS/O/H/BAF/17/05/0024","Axis Balanced Advantage Fund",1.63,0.06,0.0,0.43,2.12,0.66,0.06,0.0,0.27,0.99
 "AXIS/O/D/BPF/12/03/0015","Axis Banking and PSU Debt Fund",0.54,0.01,0.0,0.1,0.65,0.3,0.01,0.0,0.05,0.36
-"AXIS/O/O/EIN/25/12/0104","Axis BSE India Sector Leaders Index Fund",0.9,0.02,0.0,0.23,1.15,0.13,0.02,0.0,0.11,0.26
+"AXIS/O/O/EIN/25/12/0104","Axis BSE India Sector Leaders Index Fund",0.9,0.02,0.0,0.24,1.16,0.13,0.02,0.0,0.11,0.26
 "AXIS/O/O/EET/22/09/0073","Axis BSE SENSEX ETF",0.03,0.0,0.0,0.01,0.04,0.0,0.0,0.0,0.0,0.0
-"AXIS/O/O /EIN/23/12/0084","Axis BSE SENSEX Index Fund",0.61,0.01,0.0,0.17,0.79,0.09,0.01,0.0,0.09,0.19
-"AXIS/O/E/THE/22/12/0070","Axis Business Cycles Fund",1.74,0.08,0.0,0.54,2.36,1.15,0.08,0.0,0.38,1.61
+"AXIS/O/O /EIN/23/12/0084","Axis BSE SENSEX Index Fund",0.61,0.01,0.0,0.18,0.8,0.09,0.01,0.0,0.09,0.19
+"AXIS/O/E/THE/22/12/0070","Axis Business Cycles Fund",1.74,0.08,0.0,0.48,2.3,1.15,0.08,0.0,0.38,1.61
 "Lock-IN - AXIS/O/S/CHI/15/09/0020","Axis Children's Fund",1.95,0.02,0.0,0.38,2.35,1.18,0.02,0.0,0.25,1.45
-"AXIS/O/H/CHF/10/05/0006","Axis Conservative Hybrid Fund",1.84,0.0,0.0,0.3,2.14,0.99,0.0,0.0,0.18,1.17
+"AXIS/O/H/CHF/10/05/0006","Axis Conservative Hybrid Fund",1.84,0.0,0.0,0.32,2.16,0.99,0.0,0.0,0.18,1.17
 "AXIS/O/E/THE/24/06/0088","Axis Consumption Fund",1.71,0.04,0.0,0.37,2.12,0.61,0.04,0.0,0.2,0.85
-"AXIS/O/D/CBF/17/05/0023","Axis Corporate Bond Fund",0.83,0.01,0.0,0.14,0.98,0.32,0.01,0.0,0.06,0.39
-"AXIS/O/D/CRF/14/03/0017","Axis Credit Risk Fund",1.35,0.01,0.0,0.21,1.57,0.68,0.01,0.0,0.13,0.82
+"AXIS/O/D/CBF/17/05/0023","Axis Corporate Bond Fund",0.83,0.01,0.0,0.15,0.99,0.32,0.01,0.0,0.06,0.39
+"AXIS/O/D/CRF/14/03/0017","Axis Credit Risk Fund",1.35,0.01,0.0,0.23,1.59,0.68,0.01,0.0,0.13,0.82
 "AXIS/O/O/DIN/22/10/0069","Axis CRISIL IBX 50:50 Gilt Plus SDL June 2028 Index Fund",0.3,0.01,0.0,0.05,0.36,0.15,0.01,0.0,0.03,0.19
-"AXIS/O/O/DIN/22/10/0071","Axis CRISIL IBX 50:50 Gilt Plus SDL September 2027 Index Fund",0.36,0.0,0.0,0.03,0.39,0.13,0.0,0.0,0.02,0.15
+"AXIS/O/O/DIN/22/10/0071","Axis CRISIL IBX 50:50 Gilt Plus SDL September 2027 Index Fund",0.36,0.0,0.0,0.05,0.41,0.13,0.0,0.0,0.02,0.15
 "AXIS/O/O/DIN/22/01/0063","Axis CRISIL IBX SDL MAY 2027 Index Fund",0.24,0.0,0.0,0.04,0.28,0.13,0.0,0.0,0.02,0.15
 "AXIS/O/O/DIN/24/09/0089","Axis CRISIL-IBX AAA Bond Nbfc - JUN 2027 Index Fund",0.41,0.01,0.0,0.07,0.49,0.13,0.01,0.0,0.02,0.16
 "AXIS/O/O/DIN/25/05/0100","Axis CRISIL-IBX Financial Services 3-6 Months Debt Index Fund",0.22,0.01,0.0,0.04,0.27,0.09,0.01,0.0,0.02,0.12
 "AXIS/O/D/DBF/11/03/0010","Axis Dynamic Term Fund",0.53,0.01,0.01,0.09,0.64,0.27,0.01,0.01,0.05,0.34
 "AXIS/O/E/ELS/09/11/0005","Axis ELSS- Tax Saver Fund",1.33,0.06,0.0,0.34,1.73,0.72,0.06,0.0,0.24,1.02
-"AXIS/O/H/ESF/15/06/0019","Axis Equity Savings Fund",1.94,0.11,0.0,0.64,2.69,0.97,0.11,0.0,0.46,1.54
+"AXIS/O/H/ESF/15/06/0019","Axis Equity Savings Fund",1.94,0.11,0.0,0.62,2.67,0.97,0.11,0.0,0.46,1.54
 "AXIS/O/E/THE/19/12/0042","Axis ESG Integration Strategy Fund",1.91,0.16,0.0,0.64,2.71,1.18,0.16,0.0,0.52,1.86
-"AXIS/O/E/FCF/17/05/0025","Axis Flexi Cap Fund",1.46,0.04,0.0,0.34,1.84,0.62,0.04,0.0,0.18,0.84
+"AXIS/O/E/FCF/17/05/0025","Axis Flexi Cap Fund",1.45,0.04,0.0,0.33,1.82,0.61,0.04,0.0,0.18,0.83
 "AXIS/O/D/FLF/21/03/0053","Axis Floating Interest Rates Fund",0.42,0.01,0.01,0.07,0.51,0.16,0.01,0.01,0.03,0.21
-"AXIS/O/E/FOC/12/02/0014","Axis Focused Fund",1.48,0.04,0.0,0.36,1.88,0.73,0.04,0.0,0.21,0.98
+"AXIS/O/E/FOC/12/02/0014","Axis Focused Fund",1.48,0.04,0.0,0.34,1.86,0.73,0.04,0.0,0.21,0.98
 "AXIS/O/D/GIL/11/12/0013","Axis Gilt Fund",0.74,0.0,0.02,0.13,0.89,0.37,0.0,0.02,0.07,0.46
 "AXIS/O/O/FOO/20/07/0045","Axis Global Equity Alpha Fund of Fund",1.35,0.0,0.0,0.23,1.58,0.69,0.0,0.0,0.12,0.81
 "AXIS/O/O/FOO/20/12/0049","Axis Global Innovation Fund of Fund",1.35,0.0,0.0,0.23,1.58,0.72,0.0,0.0,0.13,0.85
-"AXIS/O/O/FOD/25/11/0103","Axis Gold and Silver Passive FoF",0.57,0.01,0.0,0.09,0.67,0.17,0.01,0.0,0.03,0.21
+"AXIS/O/O/FOD/25/11/0103","Axis Gold and Silver Passive FoF",0.57,0.01,0.0,0.1,0.68,0.17,0.01,0.0,0.03,0.21
 "AXIS/O/O/GET/10/08/0008","Axis Gold ETF",0.3,0.0,0.0,0.05,0.35,0.0,0.0,0.0,0.0,0.0
 "AXIS/O/O/FOD/11/06/0011","Axis Gold Fund",0.6,0.0,0.0,0.11,0.71,0.39,0.0,0.0,0.07,0.46
 "AXIS/O/O/FOO/20/02/0043","Axis Greater China Equity Fund of Fund",1.35,0.0,0.0,0.24,1.59,0.5,0.0,0.0,0.09,0.59
 "AXIS/O/O/FOD/19/07/0041","Axis Income Plus Arbitrage Omni FoF",0.45,0.0,0.0,0.09,0.54,0.05,0.0,0.0,0.01,0.06
 "AXIS/O/O/FOD/25/09/0101","Axis Income Plus Arbitrage Passive FoF",0.35,0.0,0.0,0.06,0.41,0.05,0.0,0.0,0.01,0.06
-"AXIS/O/E/THE/23/09/0079","Axis India Manufacturing Fund",1.58,0.06,0.0,0.41,2.05,0.6,0.06,0.0,0.23,0.89
-"AXIS/O/E/THE/20/07/0046","Axis Innovation Fund",1.82,0.06,0.0,0.4,2.28,1.01,0.06,0.0,0.28,1.35
+"AXIS/O/E/THE/23/09/0079","Axis India Manufacturing Fund",1.58,0.06,0.0,0.39,2.03,0.6,0.06,0.0,0.23,0.89
+"AXIS/O/E/THE/20/07/0046","Axis Innovation Fund",1.82,0.06,0.0,0.41,2.29,1.01,0.06,0.0,0.27,1.34
 "AXIS/O/E/LMF/18/05/0028","Axis Large & Mid Cap Fund",1.42,0.06,0.0,0.35,1.83,0.53,0.06,0.0,0.2,0.79
-"AXIS/O/E/LCF/09/10/0003","Axis Large Cap Fund",1.33,0.05,0.0,0.35,1.73,0.62,0.05,0.0,0.22,0.89
+"AXIS/O/E/LCF/09/10/0003","Axis Large Cap Fund",1.33,0.05,0.0,0.34,1.72,0.62,0.05,0.0,0.22,0.89
 "AXIS/O/D/LIF/09/09/0002","Axis Liquid Fund",0.22,0.0,0.0,0.04,0.26,0.13,0.0,0.0,0.02,0.15
 "AXIS/O/D/LON/22/11/0068","Axis Long Term Fund",0.66,0.0,0.0,0.11,0.77,0.28,0.0,0.0,0.05,0.33
 "AXIS/O/D/MDF/11/09/0012","Axis Medium Term Fund",1.12,0.0,0.0,0.2,1.32,0.6,0.0,0.0,0.11,0.71
-"AXIS/O/E/MIF/10/12/0009","Axis Midcap Fund",1.31,0.07,0.0,0.38,1.76,0.48,0.07,0.0,0.22,0.77
-"AXIS/O/E/THE/24/09/0092","Axis Momentum Fund",1.97,0.33,0.0,1.01,3.31,0.76,0.33,0.0,0.85,1.94
+"AXIS/O/E/MIF/10/12/0009","Axis Midcap Fund",1.31,0.07,0.0,0.36,1.74,0.48,0.07,0.0,0.22,0.77
+"AXIS/O/E/THE/24/09/0092","Axis Momentum Fund",1.97,0.33,0.0,1.04,3.34,0.76,0.33,0.0,0.85,1.94
 "AXIS/O/D/MMF/19/07/0036","Axis Money Market Fund",0.3,0.01,0.0,0.05,0.36,0.16,0.01,0.0,0.03,0.2
-"AXIS/O/H/MAA/10/05/0007","Axis Multi Asset Allocation Fund",1.57,0.14,0.0,0.53,2.24,0.65,0.14,0.0,0.39,1.18
-"AXIS/O/O/FOD/21/07/0056","Axis Multi Factor Passive FoF",0.55,0.0,0.0,0.11,0.66,0.05,0.0,0.0,0.01,0.06
-"AXIS/O/O/FOD/25/09/0102","Axis Multi-Asset Omni FoF",1.06,0.01,0.0,0.17,1.24,0.12,0.01,0.0,0.03,0.16
-"AXIS/O/E/MCF/21/09/0058","Axis Multicap Fund",1.46,0.08,0.0,0.43,1.97,0.57,0.08,0.0,0.26,0.91
+"AXIS/O/H/MAA/10/05/0007","Axis Multi Asset Allocation Fund",1.58,0.14,0.0,0.53,2.25,0.66,0.14,0.0,0.39,1.19
+"AXIS/O/O/FOD/21/07/0056","Axis Multi Factor Passive FoF",0.55,0.0,0.0,0.1,0.65,0.05,0.0,0.0,0.01,0.06
+"AXIS/O/O/FOD/25/09/0102","Axis Multi-Asset Omni FoF",1.04,0.01,0.0,0.18,1.23,0.12,0.01,0.0,0.03,0.16
+"AXIS/O/E/MCF/21/09/0058","Axis Multicap Fund",1.46,0.08,0.0,0.41,1.95,0.57,0.08,0.0,0.26,0.91
 "AXIS/O/O/FOO/22/09/0066","Axis NASDAQ 100 US Specific Equity Passive FoF",0.54,0.0,0.0,0.09,0.63,0.25,0.0,0.0,0.04,0.29
 "AXIS/O/O/EIN/19/07/0040","Axis Nifty 100 Index Fund",0.79,0.01,0.0,0.17,0.97,0.18,0.01,0.0,0.06,0.25
 "AXIS/O/O/EET/17/01/0022","Axis Nifty 50 ETF",0.03,0.01,0.0,0.08,0.12,0.0,0.0,0.0,0.0,0.0
 "AXIS/O/O/EIN/21/09/0059","Axis Nifty 50 Index Fund",0.36,0.01,0.0,0.11,0.48,0.09,0.01,0.0,0.06,0.16
-"AXIS/O/O/EIN/24/06/0087","Axis Nifty 500 Index Fund",0.9,0.01,0.0,0.19,1.1,0.09,0.01,0.0,0.06,0.16
+"AXIS/O/O/EIN/24/06/0087","Axis Nifty 500 Index Fund",0.9,0.01,0.0,0.2,1.11,0.09,0.01,0.0,0.06,0.16
 "AXIS/O/O/EET/20/08/0047","Axis Nifty Bank ETF",0.17,0.01,0.0,0.06,0.24,0.0,0.0,0.0,0.0,0.0
-"AXIS/O/O/EIN/24/02/0086","Axis Nifty Bank Index Fund",0.89,0.01,0.0,0.2,1.1,0.14,0.01,0.0,0.08,0.23
-"AXIS/O/O/EIN/25/12/0109","Axis Nifty Capital Markets Index Fund",0.9,0.07,0.0,0.39,1.36,0.2,0.07,0.0,0.34,0.61
+"AXIS/O/O/EIN/24/02/0086","Axis Nifty Bank Index Fund",0.89,0.01,0.0,0.21,1.11,0.14,0.01,0.0,0.08,0.23
+"AXIS/O/O/EIN/25/12/0109","Axis Nifty Capital Markets Index Fund",0.9,0.07,0.0,0.44,1.41,0.2,0.07,0.0,0.34,0.61
 "AXIS/O/O/EET/26/07/0113","Axis Nifty Energy ETF",0.25,0.1,0.0,0.47,0.82,0.0,0.0,0.0,0.0,0.0
-"AXIS/O/O/EIN/26/06/0112","Axis Nifty Energy Index Fund",0.9,0.12,0.0,0.63,1.65,0.2,0.12,0.0,0.55,0.87
+"AXIS/O/O/EIN/26/06/0112","Axis Nifty Energy Index Fund",0.9,0.12,0.0,0.66,1.68,0.2,0.12,0.0,0.55,0.87
 "AXIS/O/O/EIN/26/09/0115","Axis Nifty Ev & New Age Automotive Index Fund",0.9,0.36,0.0,1.61,2.87,0.2,0.36,0.0,1.48,2.04
 "AXIS/O/O/EET/21/03/0055","Axis Nifty Healthcare ETF",0.33,0.01,0.0,0.1,0.44,0.0,0.0,0.0,0.0,0.0
 "AXIS/O/O/EET/21/01/0050","Axis Nifty India Consumption ETF",0.36,0.01,0.0,0.1,0.47,0.0,0.0,0.0,0.0,0.0
 "AXIS/O/O/EIN/26/03/0108","Axis Nifty India Defence Index Fund",0.9,0.06,0.0,0.39,1.35,0.2,0.06,0.0,0.28,0.54
 "AXIS/O/O/EET/21/02/0051","Axis Nifty IT ETF",0.31,0.05,0.0,0.35,0.71,0.0,0.0,0.0,0.0,0.0
-"AXIS/O/O/EIN/22/12/0078","Axis Nifty IT Index Fund",0.9,0.02,0.0,0.22,1.14,0.27,0.02,0.0,0.12,0.41
-"AXIS/O/O/EIN/21/09/0062","Axis Nifty Midcap 50 Index Fund",0.89,0.02,0.0,0.23,1.14,0.2,0.02,0.0,0.12,0.34
-"AXIS/O/O/EIN/21/09/0060","Axis Nifty Next 50 Index Fund",0.89,0.02,0.0,0.25,1.16,0.12,0.02,0.0,0.1,0.24
-"AXIS/O/O/EIN/21/09/0061","Axis Nifty Smallcap 50 Index Fund",0.9,0.03,0.0,0.27,1.2,0.23,0.03,0.0,0.17,0.43
-"AXIS/O/O/EIN/26/06/0111","Axis Nifty50 Equal Weight Index Fund",0.9,0.11,0.0,0.61,1.62,0.2,0.11,0.0,0.52,0.83
+"AXIS/O/O/EIN/22/12/0078","Axis Nifty IT Index Fund",0.9,0.02,0.0,0.23,1.15,0.27,0.02,0.0,0.12,0.41
+"AXIS/O/O/EIN/21/09/0062","Axis Nifty Midcap 50 Index Fund",0.89,0.02,0.0,0.24,1.15,0.2,0.02,0.0,0.12,0.34
+"AXIS/O/O/EIN/21/09/0060","Axis Nifty Next 50 Index Fund",0.89,0.02,0.0,0.24,1.15,0.12,0.02,0.0,0.1,0.24
+"AXIS/O/O/EIN/21/09/0061","Axis Nifty Smallcap 50 Index Fund",0.9,0.03,0.0,0.28,1.21,0.23,0.03,0.0,0.17,0.43
+"AXIS/O/O/EIN/26/06/0111","Axis Nifty50 Equal Weight Index Fund",0.9,0.11,0.0,0.64,1.65,0.2,0.11,0.0,0.52,0.83
 "AXIS/O/O/EIN/26/08/0114","Axis Nifty500 Low Volatility 50 Index Fund",0.9,0.2,0.0,1.04,2.14,0.2,0.2,0.0,0.91,1.31
-"AXIS/O/O/EIN/24/09/0094","Axis Nifty500 Momentum 50 Index Fund",0.9,0.05,0.0,0.4,1.35,0.15,0.05,0.0,0.28,0.48
-"AXIS/O/O/EIN/25/02/0099","Axis Nifty500 Quality 50 Index Fund",0.9,0.02,0.0,0.24,1.16,0.15,0.02,0.0,0.12,0.29
+"AXIS/O/O/EIN/24/09/0094","Axis Nifty500 Momentum 50 Index Fund",0.9,0.05,0.0,0.41,1.36,0.15,0.05,0.0,0.28,0.48
+"AXIS/O/O/EIN/25/02/0099","Axis Nifty500 Quality 50 Index Fund",0.9,0.02,0.0,0.25,1.17,0.15,0.02,0.0,0.12,0.29
 "AXIS/O/O/EET/24/09/0096","Axis Nifty500 Value 50 ETF",0.24,0.03,0.0,0.18,0.45,0.0,0.0,0.0,0.0,0.0
-"AXIS/O/O/EIN/24/08/0090","Axis Nifty500 Value 50 Index Fund",0.9,0.03,0.0,0.27,1.2,0.16,0.03,0.0,0.16,0.35
+"AXIS/O/O/EIN/24/08/0090","Axis Nifty500 Value 50 Index Fund",0.9,0.03,0.0,0.28,1.21,0.16,0.03,0.0,0.16,0.35
 "AXIS/O/D/ONF/19/02/0034","Axis Overnight Fund",0.09,0.0,0.02,0.02,0.13,0.06,0.0,0.02,0.01,0.09
-"AXIS/O/E/THE/20/07/0044","Axis Quant Fund",2.02,0.51,0.0,1.46,3.99,0.82,0.51,0.0,1.27,2.6
-"AXIS/O/S/RET/19/07/0037","Axis Retirement Fund - Aggressive Plan",2.04,0.02,0.0,0.42,2.48,0.98,0.02,0.0,0.22,1.22
+"AXIS/O/E/THE/20/07/0044","Axis Quant Fund",2.01,0.51,0.0,1.47,3.99,0.82,0.51,0.0,1.27,2.6
+"AXIS/O/S/RET/19/07/0037","Axis Retirement Fund - Aggressive Plan",2.04,0.02,0.0,0.4,2.46,0.98,0.02,0.0,0.22,1.22
 "AXIS/O/S/RET/19/07/0038","Axis Retirement Fund - Conservative Plan",1.83,0.01,0.0,0.33,2.17,1.07,0.01,0.0,0.2,1.28
-"AXIS/O/S/RET/19/07/0039","Axis Retirement Fund - Dynamic Plan",2.1,0.03,0.0,0.43,2.56,1.07,0.03,0.0,0.24,1.34
+"AXIS/O/S/RET/19/07/0039","Axis Retirement Fund - Dynamic Plan",2.1,0.03,0.0,0.42,2.55,1.07,0.03,0.0,0.24,1.34
 "AXIS/O/E/THE/25/03/0098","Axis Services Opportunities Fund",1.84,0.03,0.0,0.37,2.24,0.78,0.03,0.0,0.2,1.01
 "AXIS/O/D/SDF/09/11/0004","Axis Short Term Fund",0.79,0.01,0.01,0.14,0.95,0.34,0.01,0.01,0.06,0.42
 "AXIS/O/O/OET/22/07/0065","Axis Silver ETF",0.36,0.0,0.0,0.06,0.42,0.0,0.0,0.0,0.0,0.0
-"AXIS/O/O/FOD/22/07/0064","Axis Silver Fund of Fund",0.54,0.01,0.0,0.1,0.65,0.11,0.01,0.0,0.02,0.14
-"AXIS/O/E/SCF/13/09/0016","Axis Small Cap Fund",1.34,0.03,0.0,0.29,1.66,0.51,0.03,0.0,0.15,0.69
+"AXIS/O/O/FOD/22/07/0064","Axis Silver Fund of Fund",0.54,0.01,0.0,0.09,0.64,0.11,0.01,0.0,0.02,0.14
+"AXIS/O/E/SCF/13/09/0016","Axis Small Cap Fund",1.34,0.03,0.0,0.28,1.65,0.51,0.03,0.0,0.15,0.69
 "AXIS/O/D/USD/18/08/0029","Axis Ultra Short Term Fund",1.06,0.01,0.0,0.17,1.24,0.3,0.01,0.0,0.05,0.36
 "AXIS/O/D/LOW/09/09/0001","Axis Ultra Short to Short Term Fund",0.6,0.02,0.0,0.11,0.73,0.3,0.02,0.0,0.05,0.37
 "AXIS/O/O/FOO/23/11/0081","Axis US Specific Treasury Dynamic Debt Passive FoF",0.13,0.0,0.0,0.02,0.15,0.08,0.0,0.0,0.01,0.09
-"AXIS/O/E/VAF/20/09/0048","Axis Value Fund",1.75,0.06,0.0,0.38,2.19,0.58,0.06,0.0,0.21,0.85
+"AXIS/O/E/VAF/20/09/0048","Axis Value Fund",1.75,0.06,0.0,0.39,2.2,0.58,0.06,0.0,0.21,0.85
 "BFAM/O/E/ARB/23/05/0005","Bajaj Finserv Arbitrage Fund",0.9,0.19,0.04,0.85,1.98,0.31,0.19,0.04,0.74,1.28
 "BFAM/O/H/BAF/23/05/0007","Bajaj Finserv Balanced Advantage Fund",1.86,0.16,0.01,0.64,2.67,0.52,0.16,0.01,0.4,1.09
 "BFAM/O/E /SEC/25/09/0022","Bajaj Finserv Banking and Financial Services Fund",2.09,0.11,0.01,0.59,2.8,0.66,0.11,0.01,0.33,1.11
@@ -258,9 +258,9 @@
 "BNDN/O/E/EIN/24/03/0075","Bandhan BSE Healthcare Index Fund",0.88,0.01,0.0,0.24,1.13,0.19,0.01,0.0,0.12,0.32
 "BNDN/O/E/EIN/25/07/0086","Bandhan BSE India Sector Leaders Index Fund",0.9,0.01,0.0,0.19,1.1,0.24,0.01,0.0,0.11,0.36
 "BNDN/O/O/EIN/16/03/0029","Bandhan BSE SENSEX ETF",0.27,0.0,0.0,0.05,0.32,0.0,0.0,0.0,0.0,0.0
-"BNDN/O/E/THE/24/08/0074","Bandhan Business Cycle Fund",1.92,0.08,0.0,0.46,2.46,0.73,0.08,0.0,0.28,1.09
+"BNDN/O/E/THE/24/08/0074","Bandhan Business Cycle Fund",1.91,0.08,0.0,0.46,2.45,0.72,0.08,0.0,0.28,1.08
 "BNDN/O/H/CHF/09/12/0023","Bandhan Conservative Hybrid Fund",1.65,0.01,0.0,0.28,1.94,0.74,0.01,0.0,0.14,0.89
-"BNDN/O/O/FOD/09/11/0020","Bandhan Conservative Hybrid Passive FoF",0.25,0.0,0.0,0.03,0.28,0.03,0.0,0.0,0.01,0.04
+"BNDN/O/O/FOD/09/11/0020","Bandhan Conservative Hybrid Passive FoF",0.25,0.0,0.0,0.03,0.28,0.04,0.0,0.0,0.01,0.05
 "BNDN/O/E/COF/26/06/0092","Bandhan Contra Fund",1.77,0.26,0.02,0.88,2.93,0.34,0.26,0.02,0.65,1.27
 "BNDN/O/D/CBF/15/06/0027","Bandhan Corporate Bond Fund",0.58,0.01,0.0,0.1,0.69,0.31,0.01,0.0,0.05,0.37
 "BNDN/O/D/CRF/17/01/0031","Bandhan Credit Risk Fund",1.42,0.0,0.0,0.25,1.67,0.56,0.0,0.0,0.1,0.66
@@ -285,8 +285,8 @@
 "BNDN/O/E/THE/25/08/0087","Bandhan Healthcare Fund",2.1,0.11,0.01,0.56,2.78,0.83,0.11,0.01,0.37,1.32
 "BNDN/O/O/FOD/04/07/0009","Bandhan Income Plus Arbitrage Active FoF",0.25,0.0,0.0,0.05,0.3,0.03,0.0,0.0,0.01,0.04
 "BNDN/O/E/SEC/10/09/0024","Bandhan Infrastructure Fund",1.83,0.04,0.0,0.38,2.25,0.83,0.04,0.0,0.22,1.09
-"BNDN/O/E /THE/24/02/0071","Bandhan Innovation Fund",1.64,0.11,0.01,0.49,2.25,0.51,0.11,0.01,0.32,0.95
-"BNDN/O/E/LMF/05/06/0010","Bandhan Large & Mid Cap Fund",1.39,0.19,0.01,0.64,2.23,0.45,0.19,0.01,0.47,1.12
+"BNDN/O/E /THE/24/02/0071","Bandhan Innovation Fund",1.64,0.11,0.01,0.49,2.25,0.51,0.11,0.01,0.31,0.94
+"BNDN/O/E/LMF/05/06/0010","Bandhan Large & Mid Cap Fund",1.39,0.19,0.01,0.63,2.22,0.45,0.19,0.01,0.47,1.12
 "BNDN/O/E/LCF/06/02/0014","Bandhan Large Cap Fund",1.71,0.06,0.0,0.41,2.18,0.74,0.06,0.0,0.26,1.06
 "BNDN/O/D/LIF/01/07/0003","Bandhan Liquid Fund",0.2,0.0,0.0,0.03,0.23,0.06,0.0,0.0,0.01,0.07
 "BNDN/O/D/LON/24/02/0070","Bandhan Long Term Fund",0.59,0.0,0.0,0.1,0.69,0.24,0.0,0.0,0.04,0.28
@@ -296,7 +296,7 @@
 "BNDN/O/D/MMF/02/10/0007","Bandhan Money Market Fund",0.3,0.01,0.0,0.05,0.36,0.09,0.01,0.0,0.01,0.11
 "BNDN/O/H/MAA/23/12/0068","Bandhan Multi Asset Allocation Fund",1.56,0.08,0.01,0.5,2.15,0.47,0.08,0.01,0.31,0.87
 "BNDN/O/E/MCF/21/09/0048","Bandhan Multi Cap Fund",1.67,0.09,0.0,0.45,2.21,0.57,0.09,0.0,0.28,0.94
-"BNDN/O/O/FOD/09/11/0021","Bandhan Multi-Asset Passive FoF",0.52,0.0,0.0,0.09,0.61,0.04,0.0,0.0,0.03,0.07
+"BNDN/O/O/FOD/09/11/0021","Bandhan Multi-Asset Passive FoF",0.49,0.0,0.0,0.09,0.58,0.04,0.0,0.0,0.03,0.07
 "BNDN/O/E/THE/25/05/0085","Bandhan Multi-Factor Fund",2.07,0.4,0.04,1.69,4.2,0.82,0.4,0.04,1.51,2.77
 "BNDN/O/O/EIN/21/12/0049","Bandhan Nifty 100 Index Fund",0.53,0.01,0.0,0.17,0.71,0.1,0.01,0.0,0.1,0.21
 "BNDN/O/E/EIN/24/08/0079","Bandhan Nifty 200 Quality 30 Index Fund",0.87,0.01,0.0,0.27,1.15,0.31,0.01,0.0,0.19,0.51
@@ -320,12 +320,12 @@
 "BNDN/O/O/OET/25/09/0088","Bandhan Silver ETF",0.38,0.0,0.0,0.07,0.45,0.0,0.0,0.0,0.0,0.0
 "BNDN/O/O/FOD/25/11/0091","Bandhan Silver ETF FoF",0.5,0.01,0.0,0.08,0.59,0.09,0.01,0.0,0.03,0.13
 "BNDN/O/E/SCF/19/10/0043","Bandhan Small Cap Fund",1.3,0.06,0.0,0.35,1.71,0.43,0.06,0.0,0.2,0.69
-"IDFC/O/E/SEC/22/09/0053","Bandhan Transportation and Logistics Fund",2.03,0.05,0.0,0.43,2.51,0.8,0.05,0.0,0.24,1.09
+"IDFC/O/E/SEC/22/09/0053","Bandhan Transportation and Logistics Fund",2.02,0.05,0.0,0.43,2.5,0.79,0.05,0.0,0.24,1.08
 "BNDN /O/D/USD/18/05/0034","Bandhan Ultra Short Term Fund",0.39,0.02,0.0,0.07,0.48,0.23,0.02,0.0,0.04,0.29
 "BNDN/O/D/LOW/05/07/0012","Bandhan Ultra Short to Short Term Fund",0.56,0.03,0.0,0.1,0.69,0.29,0.03,0.0,0.06,0.38
 "BNDN/O/O/FOO/21/06/0047","Bandhan US Specific Equity Active FoF",1.36,0.0,0.0,0.23,1.59,0.53,0.0,0.0,0.09,0.62
 "BNDN/O/D/OIN/23/02/0061","Bandhan US Treasury Bond 0-1 Year Specific Debt Passive FoF",0.13,0.01,0.0,0.02,0.16,0.08,0.01,0.0,0.01,0.1
-"BNDN/O/E/VAF/08/01/0016","Bandhan Value Fund",1.5,0.06,0.0,0.39,1.95,0.63,0.06,0.0,0.24,0.93
+"BNDN/O/E/VAF/08/01/0016","Bandhan Value Fund",1.49,0.06,0.0,0.39,1.94,0.62,0.06,0.0,0.24,0.92
 "BOIA/O/H/BHF/16/04/0010","Bank of India Aggressive Hybrid Fund",1.71,0.07,0.0,0.43,2.21,0.54,0.07,0.0,0.22,0.83
 "BOIA/O/H/ARB/18/05/0012","Bank of India Arbitrage Fund",0.88,0.4,0.17,1.33,2.78,0.29,0.4,0.17,1.23,2.09
 "BOIA/O/H/BAF/14/01/0008","Bank of India Balanced Advantage Fund",2.1,0.05,0.02,0.49,2.66,1.01,0.05,0.02,0.3,1.38
@@ -604,7 +604,7 @@
 "EDEL/O/O/OET/23/10/0057","Edelweiss Silver ETF",0.42,0.0,0.0,0.08,0.5,0.0,0.0,0.0,0.0,0.0
 "EDEL/O/O/FOD/25/11/0077","Edelweiss Silver ETF Fund of Fund",0.48,0.0,0.0,0.08,0.56,0.1,0.0,0.0,0.03,0.13
 "EDEL/O/E/SCF/18/08/0022","Edelweiss Small Cap Fund",1.54,0.04,0.0,0.37,1.95,0.43,0.04,0.0,0.17,0.64
-"EDEL/O/E/THE/23/11/0058","Edelweiss Technology Fund",2.0,0.03,0.0,0.38,2.41,0.64,0.03,0.0,0.16,0.83
+"EDEL/O/E/THE/23/11/0058","Edelweiss Technology Fund",1.99,0.03,0.0,0.38,2.4,0.64,0.03,0.0,0.16,0.83
 "EDEL/O/D/UST/26/07/0085","Edelweiss Ultra Short Term Fund",0.55,0.01,0.0,0.1,0.66,0.15,0.01,0.0,0.02,0.18
 "EDEL/O/D/LOW/25/02/0068","Edelweiss Ultra Short to Short Term Fund",0.86,0.01,0.0,0.13,1.0,0.21,0.01,0.0,0.03,0.25
 "EDEL/O/O/FOO/19/12/0029","Edelweiss US Technology Equity Fund of Fund",1.31,0.0,0.0,0.23,1.54,0.61,0.0,0.0,0.11,0.72
@@ -646,7 +646,7 @@
 "FTMF/O/D/USD/24/07/0048","Franklin India Ultra Short Term Fund",0.61,0.01,0.0,0.09,0.71,0.24,0.01,0.0,0.04,0.29
 "FTMF/O/D /LOW/25/02/0050","Franklin India Ultra Short to Short Term Fund",0.61,0.01,0.0,0.1,0.72,0.22,0.01,0.0,0.04,0.27
 "FTMF/O/O/FOO/11/08/0029","Franklin U. S. Opportunities Equity Active Fund of Funds",1.25,0.0,0.0,0.21,1.46,0.45,0.0,0.0,0.08,0.53
-"INDB/O/H/AHF/18/05/0008","Groww Aggressive Hybrid Fund",2.07,0.14,0.01,0.61,2.83,1.39,0.14,0.01,0.53,2.07
+"INDB/O/H/AHF/18/05/0008","Groww Aggressive Hybrid Fund",2.08,0.14,0.01,0.61,2.84,1.4,0.14,0.01,0.53,2.08
 "GROW/O/E /ARB/26/02/0059","Groww Arbitrage Fund",0.83,0.14,0.06,1.43,2.46,0.21,0.14,0.06,1.35,1.76
 "GROW/O/E/SEC/23/11/0012","Groww Banking & Financial Services Fund",2.1,0.25,0.02,0.81,3.18,0.58,0.25,0.02,0.6,1.45
 "GROW/O/O/EET/25/11/0055","Groww BSE Hospitals ETF",0.0,0.0,0.0,0.0,0.0,0.45,0.0,0.0,0.09,0.54
@@ -657,7 +657,7 @@
 "INDB/O/E/ELS/17/08/0006","Groww ELSS Tax Saver Fund",2.08,0.15,0.01,0.59,2.83,0.83,0.15,0.01,0.44,1.43
 "GROW/O/D /GIL/25/03/0029","Groww Gilt Fund",1.44,0.0,0.03,0.21,1.68,0.46,0.0,0.03,0.08,0.57
 "GROW/O/O/GET/24/09/0020","Groww Gold ETF",0.0,0.0,0.0,0.0,0.0,0.6,0.0,0.0,0.11,0.71
-"GROW/O/O/FOD/24/09/0021","Groww Gold ETF FoF",0.3,0.01,0.0,0.05,0.36,0.1,0.01,0.0,0.03,0.14
+"GROW/O/O/FOD/24/09/0021","Groww Gold ETF FoF",0.3,0.01,0.0,0.06,0.37,0.1,0.01,0.0,0.03,0.14
 "INDB/O/E/LCF/11/11/0002","Groww Large Cap Fund",2.09,0.14,0.01,0.59,2.83,1.18,0.14,0.01,0.48,1.81
 "INDB/O/D/LIF/11/10/0001","Groww Liquid Fund",0.18,0.01,0.01,0.02,0.22,0.09,0.01,0.01,0.01,0.12
 "GROW/O/D /MMF/25/09/0048","Groww Money Market Fund",0.74,0.0,0.01,0.1,0.85,0.2,0.0,0.01,0.03,0.24
@@ -706,11 +706,11 @@
 "INDB/O/D/SDF/13/07/0003","Groww Short Term Fund",0.9,0.01,0.02,0.13,1.06,0.25,0.01,0.02,0.04,0.32
 "GROW/O/O/OET/25/04/0030","Groww Silver ETF",0.0,0.0,0.0,0.0,0.0,0.45,0.0,0.0,0.08,0.53
 "GROW/O/O/FOD/25/04/0031","Groww Silver ETF FoF",0.45,0.0,0.0,0.07,0.52,0.15,0.0,0.0,0.03,0.18
-"GROW/O/E /SCF/25/10/0051","Groww Small Cap Fund",1.88,0.14,0.01,0.55,2.58,0.46,0.14,0.01,0.37,0.98
+"GROW/O/E /SCF/25/10/0051","Groww Small Cap Fund",1.87,0.14,0.01,0.55,2.57,0.45,0.14,0.01,0.37,0.97
 "INDB/O/E/VAF/15/08/0005","Groww Value Fund",2.09,0.15,0.01,0.61,2.86,0.88,0.15,0.01,0.46,1.5
-"HDFC/O/H/AHF/18/03/0034","HDFC Aggressive Hybrid Fund",1.39,0.02,0.0,0.31,1.72,0.89,0.02,0.0,0.22,1.13
+"HDFC/O/H/AHF/18/03/0034","HDFC Aggressive Hybrid Fund",1.39,0.02,0.0,0.3,1.71,0.89,0.02,0.0,0.21,1.12
 "HDFC/O/H/ARB/07/08/0017","HDFC Arbitrage Fund",0.76,0.08,0.06,1.1,2.0,0.34,0.08,0.06,1.03,1.51
-"HDFC/O/H/BAF/18/03/0043","HDFC Balanced Advantage Fund",1.08,0.0,0.0,0.2,1.28,0.63,0.0,0.0,0.13,0.76
+"HDFC/O/H/BAF/18/03/0043","HDFC Balanced Advantage Fund",1.08,0.0,0.0,0.2,1.28,0.63,0.0,0.0,0.12,0.75
 "HDFC/O/E/SEC/21/02/0076","HDFC Banking & Financial Services Fund",1.61,0.02,0.0,0.35,1.98,0.76,0.02,0.0,0.2,0.98
 "HDFC/O/D/BPF/14/03/0023","HDFC Banking and PSU Debt Fund",0.58,0.0,0.0,0.1,0.68,0.3,0.0,0.0,0.05,0.35
 "HDFC/O/O/EET/22/10/0111","HDFC BSE 500 ETF",0.25,0.0,0.0,0.07,0.32,0.0,0.0,0.0,0.0,0.0
@@ -724,7 +724,7 @@
 "HDFC/C/D/FTP/26/10/0155","HDFC Charity Fund For Cancer Cure (FEB 2030)",0.03,0.0,0.0,0.01,0.04,0.03,0.0,0.0,0.01,0.04
 "HDFC/O/S/CHI/01/01/0007","HDFC Children's Fund",1.49,0.01,0.0,0.29,1.79,0.83,0.01,0.0,0.18,1.02
 "HDFC/O/H/CHF/03/10/0011","HDFC Conservative Hybrid Fund",1.44,0.01,0.0,0.26,1.71,1.0,0.01,0.0,0.19,1.2
-"HDFC/O/E/THE/23/04/0124","HDFC Consumption Fund",1.91,0.04,0.01,0.45,2.41,1.02,0.04,0.01,0.31,1.38
+"HDFC/O/E/THE/23/04/0124","HDFC Consumption Fund",1.91,0.04,0.01,0.44,2.4,1.02,0.04,0.01,0.31,1.38
 "HDFC/O/D/CBF/18/03/0040","HDFC Corporate Bond Fund",0.53,0.0,0.0,0.1,0.63,0.32,0.0,0.0,0.06,0.38
 "HDFC/O/D/CRF/18/03/0042","HDFC Credit Risk Fund",1.29,0.0,0.0,0.23,1.52,0.89,0.0,0.0,0.16,1.05
 "HDFC/O/O/DIN/25/03/0140","HDFC CRISIL-IBX Financial Services 3-6 Months Debt Index Fund",0.2,0.01,0.0,0.04,0.25,0.07,0.01,0.0,0.01,0.09
@@ -763,7 +763,7 @@
 "HDFC/O/E/THE/22/08/0114","HDFC MNC Fund",2.08,0.1,0.03,0.65,2.86,1.18,0.1,0.03,0.51,1.82
 "HDFC/O/D/MMF/18/03/0033","HDFC Money Market Fund",0.32,0.0,0.0,0.06,0.38,0.19,0.0,0.0,0.03,0.22
 "HDFC/O/H/MAA/18/03/0037","HDFC Multi Asset Allocation Fund",1.57,0.03,0.01,0.41,2.02,0.72,0.03,0.01,0.26,1.02
-"HDFC/O/E/MCF/21/10/0080","HDFC Multi Cap Fund",1.41,0.03,0.01,0.32,1.77,0.7,0.03,0.01,0.2,0.94
+"HDFC/O/E/MCF/21/10/0080","HDFC Multi Cap Fund",1.41,0.03,0.01,0.33,1.78,0.7,0.03,0.01,0.2,0.94
 "HDFC/O/O/FOD/07/06/0016","HDFC Multi-Asset Active FoF",0.95,0.0,0.0,0.17,1.12,0.12,0.0,0.0,0.02,0.14
 "HDFC/O/O/EIN/21/12/0082","HDFC Nifty 100 Equal Weight Index Fund",0.75,0.01,0.0,0.25,1.01,0.36,0.01,0.0,0.19,0.56
 "HDFC/O/O/OET/21/12/0087","HDFC Nifty 100 ETF",0.25,0.0,0.0,0.06,0.31,0.0,0.0,0.0,0.0,0.0
@@ -896,10 +896,10 @@
 "ICIC/O/O/EIN/17/06/0056","ICICI Prudential BSE SENSEX Index Fund",0.26,0.0,0.0,0.07,0.33,0.17,0.0,0.0,0.05,0.22
 "ICIC/O/E/THE/19/12/0118","ICICI Prudential Business Cycle Fund",1.42,0.04,0.01,0.37,1.84,0.72,0.04,0.01,0.26,1.03
 "ICIC/O/S/CHI/01/06/0015","ICICI Prudential Children's Fund",1.83,0.23,0.02,1.09,3.17,1.2,0.23,0.02,1.01,2.46
-"ICIC/O/E/SEC/19/07/0111","ICICI Prudential Commodities Fund",1.63,0.01,0.0,0.31,1.95,0.84,0.01,0.0,0.19,1.04
-"ICIC/O/E/THE/25/04/0200","ICICI Prudential Conglomerate Fund",2.03,0.03,0.0,0.37,2.43,1.11,0.03,0.0,0.29,1.43
+"ICIC/O/E/SEC/19/07/0111","ICICI Prudential Commodities Fund",1.63,0.01,0.0,0.3,1.94,0.84,0.01,0.0,0.18,1.03
+"ICIC/O/E/THE/25/04/0200","ICICI Prudential Conglomerate Fund",2.04,0.03,0.0,0.37,2.44,1.12,0.03,0.0,0.29,1.44
 "ICIC/O/H/CHF/10/10/0039","ICICI Prudential Conservative Hybrid Fund",1.43,0.01,0.0,0.29,1.73,0.84,0.01,0.0,0.19,1.04
-"ICIC/O/E/COF/26/06/0210","ICICI Prudential Contra Fund",1.75,0.32,0.04,1.48,3.59,0.66,0.32,0.04,1.3,2.32
+"ICIC/O/E/COF/26/06/0210","ICICI Prudential Contra Fund",1.74,0.32,0.04,1.48,3.58,0.65,0.32,0.04,1.3,2.31
 "ICIC/O/D/CBF/09/06/0034","ICICI Prudential Corporate Bond Fund",0.51,0.0,0.0,0.09,0.6,0.32,0.0,0.0,0.05,0.37
 "ICIC/O/D/CRF/10/10/0040","ICICI Prudential Credit Risk Fund",1.22,0.0,0.0,0.21,1.43,0.68,0.0,0.0,0.12,0.8
 "ICIC/O/O/DIN/25/02/0191","ICICI Prudential CRISIL-IBX Financial Services 3-6 Months Debt Index Fund",0.14,0.01,0.0,0.03,0.18,0.08,0.01,0.0,0.02,0.11
@@ -933,7 +933,7 @@
 "ICIC/O/E/THE/05/06/0027","ICICI Prudential Infrastructure Fund",1.52,0.03,0.0,0.36,1.91,0.99,0.03,0.0,0.28,1.3
 "ICIC/O/E/THE/23/02/0171","ICICI Prudential Innovation Fund",1.53,0.09,0.01,0.51,2.14,0.7,0.09,0.01,0.4,1.2
 "ICIC/O/E/LMF/98/05/0001","ICICI Prudential Large & Mid Cap Fund",1.33,0.09,0.01,0.52,1.95,0.68,0.09,0.01,0.41,1.19
-"ICIC/O/E/LCF/98/05/0006","ICICI Prudential Large Cap Fund (Erstwhile Bluechip Fund)",1.13,0.03,0.0,0.32,1.48,0.72,0.03,0.0,0.25,1.0
+"ICIC/O/E/LCF/98/05/0006","ICICI Prudential Large Cap Fund (Erstwhile Bluechip Fund)",1.12,0.03,0.0,0.32,1.47,0.71,0.03,0.0,0.25,0.99
 "ICIC/O/L/LCY/26/06/0206","ICICI Prudential Life Cycle Fund 2031",1.82,0.22,0.04,1.29,3.37,0.88,0.22,0.04,1.16,2.3
 "ICIC/O/L/LCY/26/05/0207","ICICI Prudential Life Cycle Fund 2036",2.07,0.19,0.03,1.22,3.51,0.99,0.19,0.03,1.1,2.31
 "ICIC/O/L/LCY/26/06/0208","ICICI Prudential Life Cycle Fund 2041",2.07,0.12,0.02,0.87,3.08,1.04,0.12,0.02,0.75,1.93
@@ -1017,9 +1017,9 @@
 "ICIC/O/D/SDF/98/05/0003","ICICI Prudential Short Term Fund",0.87,0.0,0.0,0.15,1.02,0.38,0.0,0.0,0.07,0.45
 "ICIC/O/O/OET/21/12/0137","ICICI Prudential Silver ETF",0.34,0.0,0.0,0.06,0.4,0.0,0.0,0.0,0.0,0.0
 "ICIC/O/O/FOD/21/12/0138","ICICI Prudential Silver ETF FoF",0.56,0.0,0.0,0.1,0.66,0.17,0.0,0.0,0.03,0.2
-"ICIC/O/E/SCF/07/06/0031","ICICI Prudential Small Cap Fund",1.5,0.07,0.01,0.47,2.05,0.7,0.07,0.01,0.35,1.13
+"ICIC/O/E/SCF/07/06/0031","ICICI Prudential Small Cap Fund",1.51,0.07,0.01,0.47,2.06,0.71,0.07,0.01,0.35,1.14
 "ICIC/O/O/FOO/21/11/0133","ICICI Prudential Strategic Metal and Energy Equity Fund of Fund",0.85,0.0,0.0,0.13,0.98,0.19,0.0,0.0,0.03,0.22
-"ICIC/O/E/SEC/00/01/0014","ICICI Prudential Technology Fund",1.47,0.04,0.0,0.39,1.9,0.9,0.04,0.0,0.3,1.24
+"ICIC/O/E/SEC/00/01/0014","ICICI Prudential Technology Fund",1.46,0.04,0.0,0.39,1.89,0.89,0.04,0.0,0.3,1.23
 "ICIC/O/E/THE/22/09/0155","ICICI Prudential Transportation and Logistics Fund",1.63,0.04,0.0,0.38,2.05,0.92,0.04,0.0,0.29,1.25
 "ICIC/O/D/USD/09/06/0035","ICICI Prudential Ultra Short Term Fund",0.68,0.0,0.0,0.12,0.8,0.34,0.0,0.0,0.06,0.4
 "ICIC/O/D/LOW/98/05/0005","ICICI Prudential Ultra Short to Short Term Fund",0.45,0.0,0.0,0.08,0.53,0.36,0.0,0.0,0.06,0.42
@@ -1035,6 +1035,7 @@
 "INVM/O/D/BPF/12/09/0022","Invesco India Banking and PSU Debt Fund",0.54,0.0,0.0,0.09,0.63,0.22,0.0,0.0,0.04,0.26
 "INVM/O/O/EET/26/06/0055","Invesco India BSE SENSEX ETF",0.05,0.1,0.02,0.86,1.03,0.0,0.0,0.0,0.0,0.0
 "INVM/O/O/EIN/26/03/0052","Invesco India BSE SENSEX Index Fund",0.58,0.05,0.01,0.51,1.15,0.16,0.05,0.01,0.43,0.65
+"INVM/O/O/EET/26/09/0063","Invesco India BSE Top 10 Banks ETF",0.11,0.0,0.0,0.02,0.13,0.0,0.0,0.0,0.0,0.0
 "INVM/O/E/THE/24/10/0048","Invesco India Business Cycle Fund",1.78,0.05,0.0,0.38,2.21,0.52,0.05,0.0,0.2,0.77
 "INVM/O/E/THE/25/08/0051","Invesco India Consumption Fund",2.06,0.08,0.0,0.47,2.61,0.74,0.08,0.0,0.29,1.11
 "INVM/O/E/COF/06/11/0003","Invesco India Contra Fund",1.4,0.06,0.0,0.36,1.82,0.47,0.06,0.0,0.2,0.73
@@ -1045,7 +1046,7 @@
 "INVM/O/E/THE/21/02/0035","Invesco India ESG Integration Strategy Fund",2.09,0.05,0.0,0.43,2.57,0.98,0.05,0.0,0.26,1.29
 "INVM/O/E/SEC/07/11/0014","Invesco India Financial Services Fund",1.75,0.04,0.0,0.36,2.15,0.68,0.04,0.0,0.2,0.92
 "INVM/O/E/FCF/21/09/0037","Invesco India Flexi Cap Fund",1.56,0.09,0.01,0.43,2.09,0.5,0.09,0.01,0.27,0.87
-"INVM/O/E/FOC/20/07/0033","Invesco India Focused Fund",1.54,0.03,0.0,0.32,1.89,0.47,0.03,0.0,0.14,0.64
+"INVM/O/E/FOC/20/07/0033","Invesco India Focused Fund",1.53,0.03,0.0,0.32,1.88,0.46,0.03,0.0,0.14,0.63
 "INVM/O/D/GIL/07/09/0013","Invesco India Gilt Fund",1.06,0.0,0.02,0.17,1.25,0.39,0.0,0.02,0.07,0.48
 "INVM/O/O/FOD/11/06/0021","Invesco India Gold ETF Fund of Fund",0.47,0.01,0.0,0.08,0.56,0.09,0.01,0.0,0.02,0.12
 "INVM/O/O/GET/10/01/0018","Invesco India Gold Exchange Traded Fund",0.42,0.0,0.0,0.08,0.5,0.0,0.0,0.0,0.0,0.0
@@ -1062,13 +1063,14 @@
 "INVM/O/E/MCF/07/09/0012","Invesco India Multi Cap Fund",1.61,0.06,0.0,0.37,2.04,0.61,0.06,0.0,0.22,0.89
 "INVM/O/O/OET/11/05/0020","Invesco India Nifty 50 Exchange Traded Fund",0.09,0.0,0.0,0.02,0.11,0.0,0.0,0.0,0.0,0.0
 "INVM/O/O/EET/26/06/0056","Invesco India Nifty Bank ETF",0.11,0.07,0.02,0.66,0.86,0.0,0.0,0.0,0.0,0.0
-"INVM/O/O/EIN/26/04/0053","Invesco India Nifty Bank Index Fund",0.66,0.04,0.01,0.47,1.18,0.15,0.04,0.01,0.38,0.58
+"INVM/O/O/EIN/26/04/0053","Invesco India Nifty Bank Index Fund",0.66,0.04,0.01,0.47,1.18,0.14,0.04,0.01,0.38,0.57
 "INVM/O/O/EIN/26/07/0058","Invesco India Nifty Chemical Index Fund",0.9,0.07,0.02,1.03,2.02,0.25,0.07,0.02,0.91,1.25
-"INVM/O/O/DIN/23/03/0043","Invesco India Nifty G-SEC JUL 2027 Index Fund",0.25,0.0,0.0,0.04,0.29,0.12,0.0,0.0,0.02,0.14
-"INVM/O/O/DIN/23/03/0044","Invesco India Nifty G-SEC SEP 2032 Index Fund",0.25,0.0,0.0,0.04,0.29,0.12,0.0,0.0,0.02,0.14
+"INVM/O/O/DIN/23/03/0043","Invesco India Nifty G-SEC JUL 2027 Index Fund",0.25,0.0,0.0,0.04,0.29,0.13,0.0,0.0,0.02,0.15
+"INVM/O/O/DIN/23/03/0044","Invesco India Nifty G-SEC SEP 2032 Index Fund",0.24,0.0,0.0,0.04,0.28,0.13,0.0,0.0,0.02,0.15
 "INVM/O/O/EIN/26/07/0057","Invesco India Nifty India Defence Index Fund",0.9,0.08,0.03,1.06,2.07,0.25,0.08,0.03,0.95,1.31
+"INVM/O/O/EIN/26/07/0059","Invesco India Nifty Metal Index Fund",0.9,0.0,0.0,0.16,1.06,0.25,0.0,0.0,0.04,0.29
 "INVM/O/D/ONF/19/12/0032","Invesco India Overnight Fund",0.1,0.0,0.02,0.02,0.14,0.05,0.0,0.02,0.01,0.08
-"INVM/O/E/SEC/26/02/0054","Invesco India Pharma and Healthcare Fund",2.07,0.27,0.02,0.93,3.29,0.47,0.27,0.02,0.64,1.4
+"INVM/O/E/SEC/26/02/0054","Invesco India Pharma and Healthcare Fund",2.06,0.27,0.02,0.93,3.28,0.46,0.27,0.02,0.64,1.39
 "INVM/O/E/THE/09/09/0017","Invesco India PSU Equity Fund",1.83,0.08,0.0,0.46,2.37,0.81,0.08,0.0,0.29,1.18
 "INVM/O/D/SDF/07/03/0007","Invesco India Short Term Fund",0.89,0.03,0.0,0.15,1.07,0.3,0.03,0.0,0.06,0.39
 "INVM/O/O/OET/26/06/0061","Invesco India Silver ETF",0.35,0.0,0.0,0.06,0.41,0.0,0.0,0.0,0.0,0.0
@@ -1447,11 +1449,11 @@
 "MOTO/O/O/OIN/22/03/0037","Motilal Oswal BSE Quality Index Fund",0.9,0.02,0.0,0.26,1.18,0.35,0.02,0.0,0.16,0.53
 "MOTO/O/O/EET/25/10/0086","Motilal Oswal BSE Select IPO ETF",0.45,0.02,0.0,0.21,0.68,0.0,0.0,0.0,0.0,0.0
 "MOTO/O/O/EET/26/03/0091","Motilal Oswal BSE Top 10 Banks ETF",0.1,0.04,0.01,0.54,0.69,0.0,0.0,0.0,0.0,0.0
-"MOTO/O/E/THE/24/06/0053","Motilal Oswal Business Cycle Fund",1.82,0.11,0.01,0.62,2.56,0.88,0.11,0.01,0.45,1.45
+"MOTO/O/E/THE/24/06/0053","Motilal Oswal Business Cycle Fund",1.81,0.11,0.01,0.62,2.55,0.87,0.11,0.01,0.45,1.44
 "MOTO/O/E/THE/25/04/0082","Motilal Oswal Consumption Fund",1.87,0.07,0.01,0.52,2.47,0.51,0.07,0.01,0.27,0.86
 "MOTO/O/E/COF/26/02/0092","Motilal Oswal Contra Fund",2.1,0.3,0.02,1.2,3.62,0.61,0.3,0.02,0.93,1.86
 "MOTO/O/O/FOO/23/07/0042","Motilal Oswal Developed Market Ex US Etfs Overseas Equity Passive FoF",0.48,0.0,0.0,0.09,0.57,0.04,0.0,0.0,0.01,0.05
-"MOTO/O/E/THE/24/07/0057","Motilal Oswal Digital India Fund",1.92,0.1,0.01,0.59,2.62,0.74,0.1,0.01,0.38,1.23
+"MOTO/O/E/THE/24/07/0057","Motilal Oswal Digital India Fund",1.91,0.1,0.01,0.59,2.61,0.73,0.1,0.01,0.38,1.22
 "MOTO/O/O/FOD/25/09/0088","Motilal Oswal Diversified Equity Flexicap Passive Fund of Funds",0.58,0.0,0.0,0.11,0.69,0.09,0.0,0.0,0.02,0.11
 "MOTO/O/E/ELS/14/12/0008","Motilal Oswal ELSS Tax Saver Fund",1.6,0.06,0.0,0.43,2.09,0.59,0.06,0.0,0.25,0.9
 "MOTO/O/E/SEC/25/12/0089","Motilal Oswal Financial Services Fund",2.1,0.12,0.01,0.71,2.94,0.78,0.12,0.01,0.48,1.39
@@ -1462,11 +1464,11 @@
 "MOTO/O/E/THE/24/12/0068","Motilal Oswal Infrastructure Fund",2.1,0.14,0.01,0.78,3.03,0.76,0.14,0.01,0.54,1.45
 "MOTO/O/E/THE/24/11/0065","Motilal Oswal Innovation Opportunities Fund",1.94,0.14,0.01,0.73,2.82,0.66,0.14,0.01,0.5,1.31
 "MOTO/O/E/LMF/19/03/0013","Motilal Oswal Large and Midcap Fund",1.4,0.05,0.0,0.39,1.84,0.61,0.05,0.0,0.24,0.9
-"MOTO/O/E/LCF/23/12/0045","Motilal Oswal Large Cap Fund",1.66,0.06,0.0,0.43,2.15,0.67,0.06,0.0,0.25,0.98
+"MOTO/O/E/LCF/23/12/0045","Motilal Oswal Large Cap Fund",1.66,0.06,0.0,0.43,2.15,0.66,0.06,0.0,0.25,0.97
 "MOTO/O/D/LIF/18/11/0012","Motilal Oswal Liquid Fund",0.35,0.0,0.0,0.06,0.41,0.17,0.0,0.0,0.03,0.2
 "MOTO/O/E/THE/24/06/0052","Motilal Oswal Manufacturing Fund",2.04,0.2,0.02,0.94,3.2,0.85,0.2,0.02,0.72,1.79
 "MOTO/O/E/MIF/14/01/0006","Motilal Oswal Midcap Fund",1.27,0.04,0.0,0.31,1.62,0.65,0.04,0.0,0.2,0.89
-"MOTO/O/H/FOD/26/07/0102","Motilal Oswal Multi Asset - Omni Fund of Funds",0.9,0.03,0.02,0.32,1.27,0.02,0.03,0.02,0.16,0.23
+"MOTO/O/H/FOD/26/07/0102","Motilal Oswal Multi Asset - Omni Fund of Funds",1.25,0.03,0.02,0.38,1.68,0.1,0.03,0.02,0.18,0.33
 "MOTO/O/O/FOD/20/09/0023","Motilal Oswal Multi Asset Passive Fund of Fund",0.5,0.08,0.02,0.16,0.76,0.09,0.08,0.02,0.09,0.28
 "MOTO/O/E/MCF/23/12/0048","Motilal Oswal Multi Cap Fund",1.59,0.12,0.01,0.6,2.32,0.6,0.12,0.01,0.43,1.16
 "MOTO/O/O /FOD/26/01/0090","Motilal Oswal Multi Factor Passive Fund of Funds",0.57,0.01,0.0,0.12,0.7,0.05,0.01,0.0,0.03,0.09
@@ -1764,7 +1766,7 @@
 "SBIM/O/H/ARB/06/03/0028","SBI Arbitrage Fund",0.76,0.12,0.05,1.05,1.98,0.34,0.12,0.05,0.98,1.49
 "SBIM/O/E/THE/24/01/0178","SBI Automotive Opportunities Fund",1.56,0.04,0.0,0.37,1.97,0.69,0.04,0.0,0.23,0.96
 "SBIM/O/H/DAA/21/07/0133","SBI Balanced Advantage Fund",1.28,0.02,0.01,0.34,1.65,0.64,0.02,0.01,0.23,0.9
-"SBIM/O/H/BHF/26/07/0207","SBI Balanced Hybrid Fund",1.52,0.08,0.01,0.53,2.14,0.65,0.08,0.01,0.38,1.12
+"SBIM/O/H/BHF/26/07/0207","SBI Balanced Hybrid Fund",1.52,0.08,0.01,0.52,2.13,0.65,0.08,0.01,0.38,1.12
 "SBIM/O/E/SEC/14/09/0039","SBI Banking & Financial Services Fund",1.48,0.09,0.01,0.59,2.17,0.65,0.09,0.01,0.44,1.19
 "SBIM/O/D/BPF/09/10/0034","SBI Banking & PSU Debt Fund",0.55,0.01,0.0,0.1,0.66,0.34,0.01,0.0,0.06,0.41
 "SBIM/O/O/EET/14/09/0041","SBI BSE 100 ETF",0.12,0.0,0.0,0.03,0.15,0.0,0.0,0.0,0.0,0.0
@@ -1776,7 +1778,7 @@
 "SBIM/O/O/EET/18/06/0052","SBI BSE SENSEX Next 50 ETF",0.2,0.0,0.0,0.08,0.28,0.0,0.0,0.0,0.0,0.0
 "SBIM/O/S/CHI/20/06/0116","SBI Children's Fund - Investment Plan",1.52,0.05,0.0,0.38,1.95,0.71,0.05,0.0,0.25,1.01
 "SBIM/O/S/CHI/01/07/0018","SBI Children's Fund - Savings Plan",1.08,0.01,0.0,0.2,1.29,0.74,0.01,0.0,0.15,0.9
-"SBIM/O/E/SEC/05/06/0024","SBI Comma Fund",1.86,0.03,0.0,0.41,2.3,1.04,0.03,0.0,0.28,1.35
+"SBIM/O/E/SEC/05/06/0024","SBI Comma Fund",1.86,0.03,0.0,0.41,2.3,1.04,0.03,0.0,0.27,1.34
 "SBIM/O/H/CHF/01/04/0017","SBI Conservative Hybrid Fund",1.23,0.01,0.0,0.24,1.48,0.82,0.01,0.0,0.17,1.0
 "SBIM/O/E/THE/99/04/0006","SBI Consumption Opportunities Fund",1.7,0.06,0.01,0.49,2.26,0.8,0.06,0.01,0.33,1.2
 "SBIM/O/E/COF/99/04/0009","SBI Contra Fund",1.25,0.02,0.01,0.32,1.6,0.65,0.02,0.01,0.22,0.9
@@ -1796,7 +1798,7 @@
 "SBIM/O/E/THE/24/01/0177","SBI Energy Opportunities Fund",1.53,0.03,0.0,0.33,1.89,0.71,0.03,0.0,0.2,0.94
 "SBIM/O/E/THE/18/09/0058","SBI Equity Minimum Variance Fund",0.64,0.01,0.0,0.19,0.84,0.36,0.01,0.0,0.14,0.51
 "SBIM/O/H/ESF/15/01/0045","SBI Equity Savings Fund",1.26,0.09,0.02,0.65,2.02,0.78,0.09,0.02,0.57,1.46
-"SBIM/O/E/THE/97/01/0001","SBI ESG Exclusionary Strategy Fund",1.58,0.03,0.0,0.38,1.99,1.09,0.03,0.0,0.29,1.41
+"SBIM/O/E/THE/97/01/0001","SBI ESG Exclusionary Strategy Fund",1.58,0.03,0.0,0.37,1.98,1.09,0.03,0.0,0.29,1.41
 "SBIM/C/D/FTP/19/03/0075","SBI Fixed Maturity Plan (Fmp) - Series 1 (3668 Days)",0.16,0.0,0.0,0.03,0.19,0.11,0.0,0.0,0.02,0.13
 "SBIM/C/D/FTP/19/12/0110","SBI Fixed Maturity Plan (Fmp) - Series 34 (3682 Days)",0.27,0.0,0.0,0.04,0.31,0.11,0.0,0.0,0.02,0.13
 "SBIM/C/D/FTP/21/08/0136","SBI Fixed Maturity Plan (Fmp) - Series 53 (1839 Days)",0.17,0.0,0.0,0.03,0.2,0.1,0.0,0.0,0.01,0.11
@@ -1813,7 +1815,7 @@
 "SBIM/O/D/GIL/00/11/0015","SBI Gilt Fund",0.81,0.01,0.02,0.15,0.99,0.4,0.01,0.02,0.07,0.5
 "SBIM/O/O/GET/09/01/0032","SBI Gold ETF",0.55,0.0,0.0,0.1,0.65,0.0,0.0,0.0,0.0,0.0
 "SBIM/O/O/FOD/11/08/0036","SBI Gold Fund",0.35,0.0,0.0,0.07,0.42,0.2,0.0,0.0,0.04,0.24
-"SBIM/O/E/SEC/99/04/0008","SBI Healthcare Opportunities Fund",1.54,0.04,0.0,0.38,1.96,0.68,0.04,0.0,0.22,0.94
+"SBIM/O/E/SEC/99/04/0008","SBI Healthcare Opportunities Fund",1.54,0.04,0.0,0.37,1.95,0.68,0.04,0.0,0.22,0.94
 "SBIM/O/O/FOD/25/03/0190","SBI Income Plus Arbitrage Active FoF",0.17,0.0,0.0,0.04,0.21,0.09,0.0,0.0,0.03,0.12
 "SBIM/O/E/SEC/07/04/0029","SBI Infrastructure Fund",1.61,0.04,0.0,0.41,2.06,0.84,0.04,0.0,0.27,1.15
 "SBIM/O/E/THE/24/05/0182","SBI Innovative Opportunities Fund",1.59,0.03,0.0,0.36,1.98,0.76,0.03,0.0,0.23,1.02
@@ -1827,7 +1829,7 @@
 "SBIM/O/D/MDF/03/11/0020","SBI Medium Term Fund",1.03,0.0,0.0,0.18,1.21,0.61,0.0,0.0,0.11,0.72
 "SBIM/O/D/MLD/98/09/0004","SBI Medium to Long Term Fund",1.26,0.0,0.0,0.22,1.48,0.66,0.0,0.0,0.12,0.78
 "SBIM/O/E/MIF/05/01/0023","SBI Midcap Fund",1.39,0.04,0.0,0.36,1.79,0.73,0.04,0.0,0.25,1.02
-"SBIM/O/E/THE/99/08/0013","SBI MNC Fund",1.55,0.04,0.0,0.4,1.99,0.92,0.04,0.0,0.29,1.25
+"SBIM/O/E/THE/99/08/0013","SBI MNC Fund",1.55,0.04,0.0,0.4,1.99,0.92,0.04,0.0,0.28,1.24
 "SBIM/O/D/MMF/98/11/0005","SBI Money Market Fund",0.56,0.0,0.0,0.09,0.65,0.22,0.0,0.0,0.04,0.26
 "SBIM/O/H/MAA/05/06/0025","SBI Multi Asset Allocation Fund",1.09,0.02,0.0,0.26,1.37,0.49,0.02,0.0,0.15,0.66
 "SBIM/O/E/MCF/21/11/0144","SBI Multicap Fund",1.38,0.05,0.0,0.38,1.81,0.72,0.05,0.0,0.27,1.04
@@ -1864,7 +1866,7 @@
 "SBIM/O/D/ONF/99/05/0011","SBI Overnight Fund",0.12,0.0,0.01,0.02,0.15,0.07,0.0,0.01,0.01,0.09
 "SBIM/O/E/SEC/10/02/0035","SBI PSU Fund",1.55,0.03,0.0,0.37,1.95,0.72,0.03,0.0,0.23,0.98
 "SBIM/O/E/THE/25/09/0196","SBI Quality Fund",1.67,0.11,0.01,0.63,2.42,0.71,0.11,0.01,0.48,1.31
-"SBIM/O/E/THE/24/06/0185","SBI Quant Fund",1.7,0.04,0.02,0.87,2.63,0.81,0.04,0.02,0.72,1.59
+"SBIM/O/E/THE/24/06/0185","SBI Quant Fund",1.69,0.04,0.02,0.87,2.62,0.8,0.04,0.02,0.72,1.58
 "SBIM/O/S/RET/20/01/0112","SBI Retirement Benefit Fund - Aggressive Hybrid Plan",1.72,0.03,0.0,0.39,2.14,0.9,0.03,0.0,0.25,1.18
 "SBIM/O/S/RET/20/01/0111","SBI Retirement Benefit Fund - Aggressive Plan",1.65,0.03,0.0,0.38,2.06,0.81,0.03,0.0,0.23,1.07
 "SBIM/O/S/RET/20/01/0113","SBI Retirement Benefit Fund - Conservative Hybrid Plan",1.45,0.02,0.0,0.3,1.77,1.02,0.02,0.0,0.23,1.27
@@ -1873,7 +1875,7 @@
 "SBIM/O/O/OET/24/05/0179","SBI Silver ETF",0.35,0.0,0.0,0.06,0.41,0.0,0.0,0.0,0.0,0.0
 "SBIM/O/O/FOD/24/05/0180","SBI Silver ETF Fund of Fund",0.55,0.0,0.0,0.1,0.65,0.27,0.0,0.0,0.05,0.32
 "SBIM/O/E/SCF/09/08/0033","SBI Small Cap Fund",1.28,0.02,0.0,0.28,1.58,0.62,0.02,0.0,0.17,0.81
-"SBIM/O/E/SEC/99/04/0007","SBI Technology Opportunities Fund",1.62,0.02,0.0,0.34,1.98,0.81,0.02,0.0,0.19,1.02
+"SBIM/O/E/SEC/99/04/0007","SBI Technology Opportunities Fund",1.61,0.02,0.0,0.33,1.96,0.8,0.02,0.0,0.19,1.01
 "SBIM/O/D/USD/99/05/0012","SBI Ultra Short Term Fund",0.5,0.0,0.0,0.09,0.59,0.3,0.0,0.0,0.05,0.35
 "SBIM/O/D/LOW/07/08/0030","SBI Ultra Short to Short Term Fund",0.77,0.0,0.0,0.13,0.9,0.37,0.0,0.0,0.06,0.43
 "SBIM/O/O/FOO/20/04/0115","SBI US Specific Equity Active FoF",1.4,0.0,0.0,0.25,1.65,0.86,0.0,0.0,0.15,1.01
