@@ -341,14 +341,14 @@
 "BOIA/O/D/CRF/14/09/0009","Bank of India Credit Risk Fund",1.15,0.01,0.0,0.2,1.36,0.59,0.01,0.0,0.1,0.7
 "BOIA/O/E/ELS/08/11/0005","Bank of India ELSS Tax Saver Fund",1.82,0.06,0.0,0.44,2.32,0.84,0.06,0.0,0.27,1.17
 "BOIA/O/E/FCF/20/05/0016","Bank of India Flexi Cap Fund",1.64,0.1,0.01,0.5,2.25,0.5,0.1,0.01,0.3,0.91
-"BOIA/O/E/LMF/08/07/0003","Bank of India Large & Mid Cap Fund",2.08,0.09,0.01,0.56,2.74,0.95,0.09,0.01,0.36,1.41
+"BOIA/O/E/LMF/08/07/0003","Bank of India Large & Mid Cap Fund",2.07,0.09,0.01,0.56,2.73,0.95,0.09,0.01,0.36,1.41
 "BOIA/O/E/LCF/20/07/0017","Bank of India Large Cap Fund",2.1,0.09,0.01,0.56,2.76,0.87,0.09,0.01,0.34,1.31
 "BOIA/O/D/LIF/08/06/0001","Bank of India Liquid Fund",0.12,0.01,0.0,0.02,0.15,0.07,0.01,0.0,0.01,0.09
 "BOIA/O/E/SEC/09/12/0007","Bank of India Manufacturing & Infrastructure Fund",1.89,0.09,0.01,0.52,2.51,0.58,0.09,0.01,0.28,0.96
 "BOIA/O/E/MIF/25/06/0023","Bank of India Mid Cap Fund",2.03,0.05,0.0,0.47,2.55,1.01,0.05,0.0,0.29,1.35
 "BOIA/C/E/ELS/17/10/0011","Bank of India Mid Cap Tax Fund Series 1",1.0,0.06,0.0,0.3,1.36,0.76,0.06,0.0,0.25,1.07
 "BOIA/C/E/ELS/18/06/0013","Bank of India Mid Cap Tax Fund Series 2",1.0,0.07,0.0,0.33,1.4,0.78,0.07,0.0,0.29,1.14
-"BOIA/O/D/MMF/24/12/0022","Bank of India Money Market Fund",0.45,0.01,0.0,0.08,0.54,0.13,0.01,0.0,0.02,0.16
+"BOIA/O/D/MMF/24/12/0022","Bank of India Money Market Fund",0.44,0.01,0.0,0.08,0.53,0.13,0.01,0.0,0.02,0.16
 "BOIA/O/H/MAA/24/01/0019","Bank of India Multi Asset Allocation Fund",1.67,0.07,0.0,0.44,2.18,0.76,0.07,0.0,0.27,1.1
 "BOIA/O/E/MCF/22/10/0018","Bank of India Multi Cap Fund",1.81,0.09,0.01,0.52,2.43,0.72,0.09,0.01,0.33,1.15
 "BOIA/O/D/ONF/20/01/0015","Bank of India Overnight Fund",0.12,0.0,0.01,0.02,0.15,0.08,0.0,0.01,0.01,0.1
@@ -434,7 +434,7 @@
 "CANA/O/D/MLD/02/05/0006","Canara Robeco Medium to Long Term Fund",1.59,0.0,0.0,0.25,1.84,0.61,0.0,0.0,0.11,0.72
 "CANA/O/E/MIF/21/12/0023","Canara Robeco Mid Cap Fund",1.59,0.08,0.0,0.43,2.1,0.53,0.08,0.0,0.26,0.87
 "CANA/O/H/MAA/25/02/0027","Canara Robeco Multi Asset Allocation Fund",1.79,0.07,0.01,0.45,2.32,0.64,0.07,0.01,0.27,0.99
-"CANA/O/E/MCF/23/02/0024","Canara Robeco Multi Cap Fund",1.57,0.05,0.0,0.37,1.99,0.44,0.05,0.0,0.18,0.67
+"CANA/O/E/MCF/23/02/0024","Canara Robeco Multi Cap Fund",1.57,0.05,0.0,0.37,1.99,0.44,0.05,0.0,0.17,0.66
 "CANA/O/D/ONF/19/06/0019","Canara Robeco Overnight Fund",0.09,0.0,0.0,0.01,0.1,0.07,0.0,0.0,0.01,0.08
 "CANA/O/D/SDF/10/10/0015","Canara Robeco Short Term Fund",0.85,0.0,0.0,0.14,0.99,0.33,0.0,0.0,0.06,0.39
 "CANA/O/E/SCF/18/12/0018","Canara Robeco Small Cap Fund",1.46,0.06,0.0,0.36,1.88,0.48,0.06,0.0,0.2,0.74
@@ -610,7 +610,7 @@
 "EDEL/O/D/ONF/19/03/0024","Edelweiss Overnight Fund",0.1,0.0,0.04,0.02,0.16,0.06,0.0,0.04,0.01,0.11
 "EDEL/O/E/OES/17/12/0021","Edelweiss Recently Listed IPO Fund",1.82,0.14,0.01,0.64,2.61,0.77,0.14,0.01,0.46,1.38
 "EDEL/O/O/OET/23/10/0057","Edelweiss Silver ETF",0.42,0.0,0.0,0.08,0.5,0.0,0.0,0.0,0.0,0.0
-"EDEL/O/O/FOD/25/11/0077","Edelweiss Silver ETF Fund of Fund",0.48,0.0,0.0,0.08,0.56,0.1,0.0,0.0,0.03,0.13
+"EDEL/O/O/FOD/25/11/0077","Edelweiss Silver ETF Fund of Fund",0.48,0.0,0.0,0.08,0.56,0.09,0.0,0.0,0.03,0.12
 "EDEL/O/E/SCF/18/08/0022","Edelweiss Small Cap Fund",1.54,0.04,0.0,0.37,1.95,0.43,0.04,0.0,0.17,0.64
 "EDEL/O/E/THE/23/11/0058","Edelweiss Technology Fund",2.0,0.03,0.0,0.38,2.41,0.64,0.03,0.0,0.16,0.83
 "EDEL/O/D/UST/26/07/0085","Edelweiss Ultra Short Term Fund",0.55,0.01,0.0,0.1,0.66,0.15,0.01,0.0,0.02,0.18
@@ -1042,7 +1042,7 @@
 "INVM/O/H/DAA/07/06/0009","Invesco India Balanced Advantage Fund",1.84,0.08,0.01,0.47,2.4,0.76,0.08,0.01,0.31,1.16
 "INVM/O/D/BPF/12/09/0022","Invesco India Banking and PSU Debt Fund",0.54,0.0,0.0,0.09,0.63,0.22,0.0,0.0,0.04,0.26
 "INVM/O/O/EET/26/06/0055","Invesco India BSE SENSEX ETF",0.05,0.1,0.02,0.86,1.03,0.0,0.0,0.0,0.0,0.0
-"INVM/O/O/EIN/26/03/0052","Invesco India BSE SENSEX Index Fund",0.58,0.05,0.01,0.51,1.15,0.15,0.05,0.01,0.43,0.64
+"INVM/O/O/EIN/26/03/0052","Invesco India BSE SENSEX Index Fund",0.58,0.05,0.01,0.51,1.15,0.16,0.05,0.01,0.43,0.65
 "INVM/O/O/EET/26/09/0063","Invesco India BSE Top 10 Banks ETF",0.11,0.0,0.0,0.02,0.13,0.0,0.0,0.0,0.0,0.0
 "INVM/O/E/THE/24/10/0048","Invesco India Business Cycle Fund",1.77,0.05,0.0,0.38,2.2,0.51,0.05,0.0,0.2,0.76
 "INVM/O/E/THE/25/08/0051","Invesco India Consumption Fund",2.05,0.08,0.0,0.47,2.6,0.73,0.08,0.0,0.29,1.1
@@ -1070,12 +1070,12 @@
 "INVM/O/D/MMF/09/06/0016","Invesco India Money Market Fund",0.36,0.01,0.0,0.06,0.43,0.13,0.01,0.0,0.02,0.16
 "INVM/O/H/MAA/24/09/0047","Invesco India Multi Asset Allocation Fund",1.43,0.01,0.0,0.24,1.68,0.43,0.01,0.0,0.1,0.54
 "INVM/O/E/MCF/07/09/0012","Invesco India Multi Cap Fund",1.61,0.06,0.0,0.37,2.04,0.61,0.06,0.0,0.22,0.89
-"INVM/O/O/OET/11/05/0020","Invesco India Nifty 50 Exchange Traded Fund",0.09,0.0,0.0,0.02,0.11,0.0,0.0,0.0,0.0,0.0
+"INVM/O/O/OET/11/05/0020","Invesco India Nifty 50 Exchange Traded Fund",0.08,0.0,0.0,0.02,0.1,0.0,0.0,0.0,0.0,0.0
 "INVM/O/O/EET/26/06/0056","Invesco India Nifty Bank ETF",0.11,0.07,0.02,0.66,0.86,0.0,0.0,0.0,0.0,0.0
 "INVM/O/O/EIN/26/04/0053","Invesco India Nifty Bank Index Fund",0.66,0.04,0.01,0.47,1.18,0.14,0.04,0.01,0.38,0.57
 "INVM/O/O/EIN/26/07/0058","Invesco India Nifty Chemical Index Fund",0.9,0.07,0.02,1.03,2.02,0.25,0.07,0.02,0.91,1.25
-"INVM/O/O/DIN/23/03/0043","Invesco India Nifty G-SEC JUL 2027 Index Fund",0.25,0.0,0.0,0.04,0.29,0.12,0.0,0.0,0.02,0.14
-"INVM/O/O/DIN/23/03/0044","Invesco India Nifty G-SEC SEP 2032 Index Fund",0.25,0.0,0.0,0.04,0.29,0.13,0.0,0.0,0.02,0.15
+"INVM/O/O/DIN/23/03/0043","Invesco India Nifty G-SEC JUL 2027 Index Fund",0.25,0.0,0.0,0.04,0.29,0.13,0.0,0.0,0.02,0.15
+"INVM/O/O/DIN/23/03/0044","Invesco India Nifty G-SEC SEP 2032 Index Fund",0.25,0.0,0.0,0.04,0.29,0.12,0.0,0.0,0.02,0.14
 "INVM/O/O/EIN/26/07/0057","Invesco India Nifty India Defence Index Fund",0.9,0.08,0.03,1.06,2.07,0.25,0.08,0.03,0.95,1.31
 "INVM/O/O/EIN/26/07/0059","Invesco India Nifty Metal Index Fund",0.9,0.0,0.0,0.16,1.06,0.25,0.0,0.0,0.04,0.29
 "INVM/O/D/ONF/19/12/0032","Invesco India Overnight Fund",0.1,0.0,0.02,0.02,0.14,0.05,0.0,0.02,0.01,0.08
@@ -1143,7 +1143,7 @@
 "JMFI/O/D/ONF/19/11/0012","JM Overnight Fund",0.13,0.0,0.03,0.02,0.18,0.07,0.0,0.03,0.01,0.11
 "JMFI/O/D/SDF/21/11/0013","JM Short Term Fund",0.93,0.0,0.0,0.15,1.08,0.32,0.0,0.0,0.06,0.38
 "JMFI/O/E/SCF/23/11/0016","JM Small Cap Fund",1.94,0.09,0.01,0.5,2.54,0.61,0.09,0.01,0.29,1.0
-"JMFI/O/D/LOW/06/08/0008","JM Ultra Short to Short Term Fund",0.72,0.0,0.0,0.11,0.83,0.36,0.0,0.0,0.06,0.42
+"JMFI/O/D/LOW/06/08/0008","JM Ultra Short to Short Term Fund",0.73,0.0,0.0,0.11,0.84,0.36,0.0,0.0,0.06,0.42
 "JMFI/O/E/VAF/97/03/0005","JM Value Fund",2.03,0.13,0.01,0.61,2.78,1.05,0.13,0.01,0.46,1.65
 "KOTM/O/E/THE/25/07/0151","Kotak Active Momentum Fund",1.8,0.0885,0.0194,0.9454,2.8533,0.7,0.0885,0.0194,0.78,1.5879
 "KOTM/O/H/AHF/99/10/0004","Kotak Aggressive Hybrid Fund",1.51,0.0277,0.003,0.3384,1.8791,0.45,0.0277,0.003,0.16,0.6407
@@ -1358,6 +1358,7 @@
 "MIRA/O/O/EET/24/12/0080","Mirae Asset BSE Select IPO ETF",0.29,0.01,0.0,0.22,0.52,0.0,0.0,0.0,0.0,0.0
 "MIRA/O/O/FOD/24/12/0081","Mirae Asset BSE Select IPO ETF Fund of Fund",0.55,0.01,0.0,0.09,0.65,0.13,0.01,0.0,0.03,0.17
 "MIRA/O/O/EET/23/08/0056","Mirae Asset BSE SENSEX ETF",0.04,0.0,0.0,0.05,0.09,0.0,0.0,0.0,0.0,0.0
+"MIRA/O/E/COF/26/10/0109","Mirae Asset Contra Fund",2.1,0.0,0.0,0.37,2.47,0.4,0.0,0.0,0.07,0.47
 "MIRA/O/D/CBF/21/01/0025","Mirae Asset Corporate Bond Fund",0.57,0.01,0.0,0.09,0.67,0.23,0.01,0.0,0.04,0.28
 "MIRA/O/O/DIN/22/09/0042","Mirae Asset CRISIL IBX Gilt Index - April 2033 Index Fund",0.38,0.0,0.0,0.06,0.44,0.15,0.0,0.0,0.03,0.18
 "MIRA/O/O/DIN/26/10/0110","Mirae Asset CRISIL-IBX Financial Services 3-6 Months Debt Index Fund",0.18,0.0,0.0,0.03,0.21,0.08,0.0,0.0,0.01,0.09
@@ -1899,7 +1900,7 @@
 "SHRI/O/H/AHF/13/10/0001","Shriram Aggressive Hybrid Fund",2.08,0.02,0.0,0.37,2.47,0.73,0.02,0.0,0.18,0.93
 "SHRI/O/H/BAF/19/03/0004","Shriram Balanced Advantage Fund",2.09,0.03,0.01,0.42,2.55,0.64,0.03,0.01,0.2,0.88
 "SHRI/O/E/ELS/18/11/0003","Shriram ELSS Tax Saver Fund",2.09,0.06,0.0,0.42,2.57,0.71,0.06,0.0,0.24,1.01
-"SHRI/O/E/FCF/18/04/0002","Shriram Flexi Cap Fund",2.1,0.06,0.0,0.43,2.59,0.74,0.06,0.0,0.25,1.05
+"SHRI/O/E/FCF/18/04/0002","Shriram Flexi Cap Fund",2.09,0.06,0.0,0.43,2.58,0.74,0.06,0.0,0.25,1.05
 "SHRI/O/O/FOD/26/04/0011","Shriram Gold ETF Passive FoF",0.58,0.23,0.0,0.14,0.95,0.16,0.23,0.0,0.07,0.46
 "SHRI/O/D/LIF/24/06/0008","Shriram Liquid Fund",0.23,0.0,0.01,0.04,0.28,0.12,0.0,0.01,0.02,0.15
 "SHRI/O/D/MMF/25/12/0010","Shriram Money Market Fund",0.33,0.01,0.01,0.06,0.41,0.16,0.01,0.01,0.02,0.2
